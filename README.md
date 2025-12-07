@@ -8,6 +8,19 @@ Powered by Deep Learning and Computer Vision techniques, the system provides fas
 
 ---
 
+## 🖼 Application Preview
+
+### Home Screen & Upload Interface
+![Home Screen](./app_home.png)
+
+### Prediction Output (English)
+![Prediction English](./prediction_english.png)
+
+### Prediction Output (Hindi)
+![Prediction Hindi](./prediction_hindi.png)
+
+
+
 ## 🚀 Features
 
 ✅ AI-powered plant disease classification  
